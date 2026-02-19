@@ -1,0 +1,128 @@
+<section class="services-clean relative py-32 bg-[#050505]">
+  <div class="max-w-6xl mx-auto px-6 relative z-10">
+    
+    <div class="text-center mb-24">
+      <span class="text-orange-500 font-bold tracking-[0.3em] uppercase text-xs mb-4 block">Expertise</span>
+      <h2 class="services-main-title">OUR SERVICES</h2>
+      <div class="title-underline"></div>
+    </div>
+
+    <div class="services-minimal-grid">
+      
+      <div class="service-item group">
+        <div class="service-number">01</div>
+        <h3 class="service-title-white">Tabla Training</h3>
+        <p class="service-text-gray">
+          Master the intricate bols and traditional compositions of the <span class="text-white font-bold">Farrukhabad Gharana</span>.
+        </p>
+        <div class="service-hover-line"></div>
+      </div>
+
+      <div class="service-item group">
+        <div class="service-number">02</div>
+        <h3 class="service-title-white">Digital Integration</h3>
+        <p class="service-text-gray">
+          Learn to blend traditional rhythm with <span class="text-white font-bold">modern digital pads</span> and studio recording techniques.
+        </p>
+        <div class="service-hover-line"></div>
+      </div>
+
+      <div class="service-item group">
+        <div class="service-number">03</div>
+        <h3 class="service-title-white">Performance Coaching</h3>
+        <p class="service-text-gray">
+          Gain the confidence to perform on any stage with <span class="text-white font-bold">technical precision</span> and stage presence.
+        </p>
+        <div class="service-hover-line"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  /* 1. Main Heading Styles */
+  .services-main-title {
+    color: #ffffff !important;
+    font-size: 3rem !important; /* Large, clear font size */
+    font-weight: 900 !important;
+    letter-spacing: -2px !important;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    line-height: 1;
+  }
+
+  .title-underline {
+    width: 80px;
+    height: 4px;
+    background: #f97316;
+    margin: 0 auto;
+    border-radius: 50px;
+  }
+
+  /* 2. Grid Layout */
+  .services-minimal-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+    gap: 60px !important;
+  }
+
+  /* 3. Service Item Styling */
+  .service-item {
+    position: relative;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.4s ease;
+    cursor: default;
+  }
+
+  .service-number {
+    font-size: 0.85rem;
+    font-weight: 900;
+    color: #f97316;
+    margin-bottom: 1.5rem;
+    letter-spacing: 3px;
+  }
+
+  /* 4. Service Content Typography */
+  .service-title-white {
+    color: #ffffff !important;
+    font-size: 1.85rem;
+    font-weight: 800;
+    margin-bottom: 1.2rem;
+    letter-spacing: -0.5px;
+    transition: color 0.3s ease;
+  }
+
+  .service-text-gray {
+    color: #94a3b8 !important;
+    line-height: 1.8;
+    font-size: 1.05rem;
+  }
+
+  /* 5. Hover Interactions */
+  .service-hover-line {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #f97316;
+    transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .service-item:hover .service-hover-line {
+    width: 100%;
+  }
+
+  .service-item:hover .service-title-white {
+    color: #f97316 !important;
+  }
+
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .services-main-title { font-size: 2.5rem !important; }
+    .services-minimal-grid { gap: 40px !important; }
+    .service-title-white { font-size: 1.5rem; }
+  }
+</style>

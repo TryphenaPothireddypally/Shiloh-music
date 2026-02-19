@@ -1,0 +1,96 @@
+<section id="curriculum" class="curriculum-container relative py-24 bg-black">
+  <div class="max-w-6xl mx-auto px-6 relative z-10">
+    
+    <div class="text-center mb-20">
+      <h2 class="curriculum-main-title">Your Learning Path</h2>
+      <div class="w-24 h-1 bg-orange-500 mx-auto mt-4 rounded-full"></div>
+    </div>
+    
+    <div class="curriculum-grid">
+      <div class="curriculum-glass-card group">
+        <div class="phase-label">Phase 01</div>
+        <h3 class="phase-title">Beginner: Fundamentals</h3>
+        <p class="phase-description">
+          A structured approach to mastering the art of the Gharanas, focusing on <span class="text-orange-400 font-bold">hand positioning</span> and basic strokes.
+        </p>
+      </div>
+
+      <div class="curriculum-glass-card group">
+        <div class="phase-label">Phase 02</div>
+        <h3 class="phase-title">Intermediate: Complex Rhythms</h3>
+        <p class="phase-description">
+          Exploring Kaida, Rela, and diverse compositions from the <span class="text-white font-bold">Farrukhabad tradition</span>.
+        </p>
+      </div>
+
+      <div class="curriculum-glass-card group">
+        <div class="phase-label">Phase 03</div>
+        <h3 class="phase-title">Advanced: Performance Mastery</h3>
+        <p class="phase-description">
+          Developing the stamina and <span class="text-orange-400 font-bold">speed required</span> for classical solo performances.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* 1. Layout Fixes */
+  .curriculum-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)) !important;
+    gap: 2rem !important;
+  }
+
+  /* 2. THE GLASS CARD REPAIR */
+  .curriculum-glass-card {
+    background: rgba(255, 255, 255, 0.04) !important;
+    backdrop-filter: blur(15px) !important;
+    padding: 3rem !important; /* Thick padding like the instructor cards */
+    border-radius: 40px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    transition: all 0.4s ease;
+  }
+
+  .curriculum-glass-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: rgba(249, 115, 22, 0.5) !important;
+  }
+
+  /* 3. TEXT COLOR PROTECTION */
+  .curriculum-main-title {
+    color: #ffffff !important; /* Forces pure white */
+    font-size: 3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+  }
+
+  .phase-label {
+    color: #f97316 !important; /* High-contrast orange */
+    font-weight: 900;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+  }
+
+  .phase-title {
+    color: #ffffff !important; /* Fixes the blending issue */
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  .phase-description {
+    color: #cbd5e1 !important; /* Light slate for readability */
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 768px) {
+    .curriculum-main-title { font-size: 2.2rem; }
+    .curriculum-glass-card { padding: 2rem !important; }
+  }
+</style>

@@ -1,0 +1,145 @@
+<nav class="nav-container">
+  <div class="nav-glass">
+    <a href="/" class="logo-wrapper">
+      <div class="logo-text-live">
+        <span class="l">S</span>
+        <span class="l">H</span>
+        <span class="l">I</span>
+        <span class="l">L</span>
+        <span class="l">O</span>
+        <span class="l">H</span>
+        <div class="live-dot"></div>
+      </div>
+    </a>
+
+    <div class="nav-links">
+      <a href="#instructor" class="nav-item">Instructor</a>
+      <a href="#curriculum" class="nav-item">Curriculum</a>
+      <a href="#enroll" class="enroll-btn">ENROLL</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+  .nav-container {
+    position: fixed;
+    top: 20px;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    padding: 0 20px;
+  }
+
+  .nav-glass {
+    width: 100%;
+    max-width: 1100px;
+    background: rgba(15, 23, 42, 0.4); 
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 100px;
+    padding: 12px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  }
+
+  /* --- LOGO ANIMATION (AUTO-START) --- */
+  .logo-wrapper {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+  }
+
+  .logo-text-live {
+    display: flex;
+    font-size: 1.7rem;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: 2px;
+  }
+
+  .logo-text-live .l {
+    display: inline-block;
+    /* This makes them float subtly forever */
+    animation: floatingRhythm 3s infinite ease-in-out;
+    opacity: 0; /* Start hidden for the intro */
+    transform: translateY(20px);
+    /* This plays the "Enter" animation once when page opens */
+    animation: 
+      introFadeIn 0.8s forwards cubic-bezier(0.175, 0.885, 0.32, 1.275),
+      floatingRhythm 3s infinite 0.8s ease-in-out; 
+  }
+
+  /* Individual delays so they "wave" in one by one */
+  .l:nth-child(1) { animation-delay: 0.1s, 0.1s; }
+  .l:nth-child(2) { animation-delay: 0.2s, 0.2s; }
+  .l:nth-child(3) { animation-delay: 0.3s, 0.3s; }
+  .l:nth-child(4) { animation-delay: 0.4s, 0.4s; }
+  .l:nth-child(5) { animation-delay: 0.5s, 0.5s; }
+  .l:nth-child(6) { animation-delay: 0.6s, 0.6s; }
+
+  /* --- ANIMATION KEYS --- */
+  
+  /* 1. The Entrance (Plays once on load) */
+  @keyframes introFadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* 2. The Constant Floating (Ambient movement) */
+  @keyframes floatingRhythm {
+    0%, 100% { transform: translateY(0); color: #ffffff; }
+    50% { transform: translateY(-5px); color: #f97316; }
+  }
+
+  /* 3. The Live Beat Dot */
+  .live-dot {
+    width: 8px;
+    height: 8px;
+    background: #f97316;
+    border-radius: 50%;
+    margin-bottom: 8px;
+    margin-left: 6px;
+    align-self: flex-end;
+    box-shadow: 0 0 15px #f97316;
+    animation: pulseGlow 1.5s infinite;
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% { transform: scale(1); opacity: 1; box-shadow: 0 0 5px #f97316; }
+    50% { transform: scale(1.5); opacity: 0.7; box-shadow: 0 0 20px #f97316; }
+  }
+
+  /* --- NAV LINKS --- */
+  .nav-links { display: flex; align-items: center; gap: 30px; }
+  .nav-item {
+    text-decoration: none;
+    color: #cbd5e1;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    transition: 0.3s;
+  }
+  .nav-item:hover { color: #f97316; }
+
+  .enroll-btn {
+    background: #f97316;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+  }
+  .enroll-btn:hover { transform: scale(1.05); }
+
+  @media (max-width: 768px) {
+    .nav-item { display: none; }
+  }
+</style>

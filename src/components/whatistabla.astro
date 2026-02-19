@@ -1,0 +1,127 @@
+<section class="maestro-instruments-section py-16">
+  
+  <div class="maestro-glass-container mb-12">
+    <div class="maestro-content-center">
+      <h2 class="maestro-h2">THE HEART OF <span class="orange-glow">RHYTHM</span></h2>
+      <p class="maestro-p">
+        The Tabla is the principal percussion instrument in Hindustani classical music. 
+        Consisting of two drums—the <strong>Dayan</strong> and <strong>Bayan</strong>—it offers a melodic range unmatched by any other drum in the world.
+      </p>
+      
+      <div class="maestro-icons">
+        <div class="icon-block">
+          <span class="emoji-large">🥁</span>
+          <p>Farrukhabad Mastery</p>
+        </div>
+        <div class="icon-block">
+          <span class="emoji-large">🖐️</span>
+          <p>Technique & Bols</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="maestro-glass-container">
+    <div class="maestro-content-center">
+      <h2 class="maestro-h2">THE SOUL OF <span class="blue-glow">MELODY</span></h2>
+      <p class="maestro-p">
+        The Keyboard is the gateway to <strong>Universal Music Theory</strong>. 
+        Whether mastering Western foundations or adapting 
+        <strong>Indian Ragas</strong> to the keys, we bridge the gap between 
+        tradition and modern fusion.
+      </p>
+      
+      <div class="maestro-icons">
+        <div class="icon-block">
+          <span class="emoji-large">🎹</span>
+          <p>88-Key Mastery</p>
+        </div>
+        <div class="icon-block">
+          <span class="emoji-large">🎼</span>
+          <p>Composition</p>
+        </div>
+        <div class="icon-block">
+          <span class="emoji-large">✨</span>
+          <p>Fusion Tech</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* 1. REMOVE UNWANTED SPACE */
+  .maestro-instruments-section {
+    padding: 60px 20px !important;
+    background: #000000;
+  }
+
+  /* 2. TIGHTEN THE GLASS BOX */
+  .maestro-glass-container {
+    background: rgba(255, 255, 255, 0.02) !important;
+    backdrop-filter: blur(25px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    padding: 40px 30px !important; /* Reduced from 80px to kill unwanted space */
+    border-radius: 40px;
+    max-width: 900px; /* Narrower container makes text look more structured */
+    margin: 0 auto;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    margin-bottom: 40px !important;
+  }
+
+  /* 3. CENTER EVERYTHING */
+  .maestro-content-center {
+    text-align: center; /* Forces headings and text to the middle */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .maestro-h2 { 
+    font-size: 2.5rem; 
+    font-weight: 950; 
+    color: #ffffff !important; 
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    line-height: 1.1;
+  }
+
+  .orange-glow { color: #f97316 !important; text-shadow: 0 0 15px rgba(249, 115, 22, 0.4); }
+  .blue-glow { color: #3b82f6 !important; text-shadow: 0 0 15px rgba(59, 130, 246, 0.4); }
+
+  .maestro-p { 
+    font-size: 1.1rem; 
+    color: #94a3b8 !important; 
+    line-height: 1.6;
+    max-width: 700px;
+    margin-bottom: 2rem;
+  }
+
+  /* 4. ICONS ALIGNMENT */
+  .maestro-icons {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    width: 100%;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .icon-block p {
+    color: #ffffff !important;
+    font-weight: 800;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    margin-top: 8px;
+    letter-spacing: 1px;
+  }
+
+  .emoji-large { font-size: 2rem; }
+
+  @media (max-width: 768px) {
+    .maestro-h2 { font-size: 1.8rem; }
+    .maestro-icons { flex-direction: column; gap: 1.5rem; }
+    .maestro-glass-container { padding: 30px 20px !important; }
+  }
+</style>

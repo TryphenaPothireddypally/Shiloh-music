@@ -1,0 +1,133 @@
+<section class="booking-section relative py-24 bg-black overflow-hidden" id="enroll">
+  <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-orange-500/10 blur-[120px] rounded-full -z-10"></div>
+
+  <div class="max-w-2xl mx-auto px-6 relative z-10">
+    <div class="text-center mb-12">
+      <span class="badge-orange mb-4">Enroll Now</span>
+      <h2 class="form-title">Start Your Journey</h2>
+      <p class="form-subtitle">Fill in your details below. M. Salomon will contact you shortly.</p>
+    </div>
+
+    <form action="https://api.web3forms.com/submit" method="POST" id="bookingForm" class="glass-form">
+      
+      <input type="hidden" name="access_key" value="d0db11c6-978a-43d9-9dee-6eafb56880cc">
+      <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+      <div class="maestro-stack">
+        <div class="input-group">
+          <label>Full Name</label>
+          <input type="text" id="student_name" name="name" placeholder="John Doe" required />
+        </div>
+        
+        <div class="input-group">
+          <label>Phone Number</label>
+          <input type="tel" id="student_phone" name="phone" placeholder="+91 9999999999" required />
+        </div>
+
+        <div class="input-group">
+          <label>Email Address</label>
+          <input type="email" id="student_email" name="email" placeholder="email@example.com" required />
+        </div>
+
+        <div class="input-group">
+          <label>Select Instrument</label>
+          <select id="student_instrument" name="instrument" required>
+            <option value="" disabled selected>Choose your instrument...</option>
+            <option value="Tabla">Tabla Training</option>
+            <option value="Keyboard">Keyboard Mastery</option>
+            <option value="Digital Pads">Digital Integration</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Your Message (Optional)</label>
+          <textarea id="student_message" name="message" rows="3" placeholder="Tell us about your background..."></textarea>
+        </div>
+      </div>
+
+      <div class="btn-container">
+        <button type="submit" id="submitBtn" class="submit-btn-small">
+          Confirm Registration
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<style>
+  .glass-form {
+    background: rgba(255, 255, 255, 0.03) !important;
+    backdrop-filter: blur(20px) !important;
+    padding: 3rem !important;
+    border-radius: 30px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  }
+
+  .maestro-stack {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 24px !important;
+  }
+
+  .input-group {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .input-group label {
+    color: #f97316 !important;
+    font-weight: 700 !important;
+    font-size: 0.75rem !important;
+    text-transform: uppercase;
+    margin-bottom: 10px !important;
+    letter-spacing: 1px;
+  }
+
+  .input-group input, 
+  .input-group select, 
+  .input-group textarea {
+    width: 100% !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    padding: 1rem !important;
+    border-radius: 12px !important;
+    color: white !important;
+    font-size: 0.95rem !important;
+  }
+
+  .input-group select option {
+    background-color: #1a1a1a !important;
+    color: white !important;
+  }
+
+  /* Button Container and Small Button Styling */
+  .btn-container {
+    display: flex !important;
+    justify-content: center !important;
+    margin-top: 32px !important;
+  }
+
+  .submit-btn-small {
+    background: #f97316 !important;
+    color: white !important;
+    padding: 12px 32px !important; /* Smaller padding */
+    border-radius: 50px !important;
+    font-weight: 800 !important;
+    font-size: 0.9rem !important;
+    text-transform: uppercase;
+    cursor: pointer !important;
+    border: none !important;
+    transition: all 0.3s ease !important;
+    width: auto !important; /* Prevents full-width */
+  }
+
+  .submit-btn-small:hover {
+    background: #fb923c !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 15px rgba(249, 115, 22, 0.3);
+  }
+
+  .form-title { color: white !important; font-size: 2.5rem; font-weight: 900; margin-bottom: 0.5rem; text-align: center; }
+  .form-subtitle { color: #94a3b8 !important; text-align: center; margin-bottom: 2rem; }
+  .badge-orange { background: #f97316; color: white; padding: 6px 16px; border-radius: 50px; font-weight: 800; display: block; width: fit-content; margin: 0 auto; }
+</style>

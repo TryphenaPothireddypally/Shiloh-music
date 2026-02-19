@@ -1,0 +1,214 @@
+<section class="teacher-container relative py-20" id="instructor">
+  <div class="absolute inset-0 z-0 opacity-20">
+    <img src="/tabla-bg.png" alt="" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-black"></div>
+  </div>
+
+  <div class="max-w-4xl mx-auto px-6 relative z-10">
+    
+    <div class="main-profile-box mb-16 text-center">
+      
+      <div class="maestro-icon-aura mb-6">
+        <span class="music-symbol">♪</span>
+      </div>
+
+      <div class="text-area flex flex-col items-center justify-center">
+        <span class="orange-badge mb-6">Professional Maestro</span>
+        <h1 class="heading-white mb-2">SALOMON</h1>
+        <p class="sub-orange mb-8">Music Educator | Professional Tabla Artist | Keyboard Instructor</p>
+        
+        <p class="bio-paragraph-small mb-10 max-w-2xl mx-auto">
+          With over <span class="text-orange-400 font-bold">10+ years</span> of professional performance and teaching experience. 
+          His philosophy focuses on <span class="text-white font-bold">technical precision</span> and building confidence to perform on any stage.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <span>Patancheru, H.No: 3-67/5, Gokul Nagar</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <a href="tel:+917661949429" class="contact-link">7661949429</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <a href="mailto:Salomon.watchmen@gmail.com" class="contact-link">Salomon.watchmen@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="instruments-layout">
+      <div class="glass-instrument-card">
+        <h3 class="card-title-orange mb-6">Keyboard Mastery</h3>
+        <div class="pill-container">
+          <span class="instrument-pill">Major & Minor Scales</span>
+          <span class="instrument-pill">Chord Formations</span>
+          <span class="instrument-pill">Ear Training</span>
+        </div>
+      </div>
+
+      <div class="glass-instrument-card">
+        <h3 class="card-title-orange mb-6">Taal Specialization</h3>
+        <div class="pill-container">
+          <span class="instrument-pill">Teentaal (16)</span> 
+          <span class="instrument-pill">Keherwa (8)</span> 
+          <span class="instrument-pill">Dadra (6)</span> 
+          <span class="instrument-pill">Jhaptaal (10)</span>
+        </div>
+      </div>
+
+      <div class="glass-instrument-card">
+        <h3 class="card-title-orange mb-6">Additional Percussion</h3>
+        <div class="pill-container">
+          <span class="instrument-pill">Dholak</span>
+          <span class="instrument-pill">Cajon</span>
+          <span class="instrument-pill">Octapad</span>
+          <span class="instrument-pill">Bongo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* 1. Main Container Fixes (Centered) */
+  .main-profile-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    padding: 4rem 2rem;
+    backdrop-filter: blur(20px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Decorative Music Icon Aura */
+  .maestro-icon-aura {
+    width: 80px;
+    height: 80px;
+    background: rgba(249, 115, 22, 0.1);
+    border: 1px solid rgba(249, 115, 22, 0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 30px rgba(249, 115, 22, 0.1);
+  }
+
+  .music-symbol {
+    color: #f97316;
+    font-size: 2.5rem;
+    font-weight: bold;
+    animation: rotate-slow 10s infinite linear;
+  }
+
+  @keyframes rotate-slow {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  /* 2. TEXT ALIGNMENT (Now Center-Focused) */
+  .heading-white { 
+    color: white !important; 
+    font-size: clamp(2.5rem, 8vw, 4rem) !important; 
+    font-weight: 900 !important; 
+    line-height: 1 !important; 
+    text-align: center !important; 
+    text-transform: uppercase;
+    letter-spacing: 4px;
+  }
+
+  .sub-orange { 
+    color: #f97316 !important; 
+    font-size: 1.1rem !important; 
+    font-weight: 700 !important; 
+    text-align: center !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .bio-paragraph-small { 
+    color: #cbd5e1 !important; 
+    font-size: 1.15rem !important; 
+    line-height: 1.8 !important; 
+    text-align: center !important; 
+  }
+
+  /* --- CENTERED CONTACT GRID --- */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 0.95rem;
+  }
+
+  .contact-icon { font-size: 1.4rem; }
+  .contact-link { color: white; text-decoration: none; transition: 0.3s ease; }
+  .contact-link:hover { color: #f97316; }
+
+  /* 3. INSTRUMENT CARDS */
+  .instruments-layout {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+    gap: 2rem !important; 
+    margin-top: 2rem !important;
+  }
+
+  .glass-instrument-card {
+    background: rgba(255, 255, 255, 0.04) !important; 
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 35px !important;
+    padding: 2.5rem !important; 
+    backdrop-filter: blur(15px) !important;
+    transition: transform 0.3s ease;
+  }
+
+  .glass-instrument-card:hover { transform: translateY(-10px); }
+
+  .card-title-orange { 
+    color: #f97316 !important; 
+    font-weight: 800 !important; 
+    text-transform: uppercase !important; 
+    font-size: 1.2rem !important; 
+    text-align: center !important;
+  }
+
+  .pill-container { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  
+  .instrument-pill {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    border: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .orange-badge { 
+    background: #f97316; 
+    color: white; 
+    padding: 8px 20px; 
+    border-radius: 50px; 
+    font-size: 0.8rem; 
+    font-weight: 900; 
+    text-transform: uppercase;
+  }
+
+  @media (max-width: 768px) {
+    .contact-grid { grid-template-columns: 1fr; }
+    .heading-white { font-size: 2.5rem !important; }
+  }
+</style>

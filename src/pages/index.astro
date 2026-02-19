@@ -1,17 +1,145 @@
 ---
-
+import Navbar from '../components/navbar.astro';
+import Hero from '../components/Hero.astro';
+import Teacher from '../components/Teacher.astro';
+import WhatisTabla from '../components/whatistabla.astro';
+import Curriculum from '../components/curriculum.astro';
+import Services from '../components/services.astro';
+import Bookings from '../components/bookings.astro';
 ---
 
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shiloh School of Music | Tradition & Mastery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white">
+    <Navbar />
+    <main class="content-wrapper">
+        <Hero />
+        <Teacher />
+        <WhatisTabla />
+        <Curriculum />
+        <Services />
+        <Bookings />
+    </main>
+
+    <style is:global>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap');
+
+        /* 1. RESTORED BACKGROUND (Exactly like your original) */
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif !important;
+            margin: 0;
+            padding: 0;
+            background-color: #000000;
+            background-image: 
+                linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+                url('/Tabla2.jpg');
+            background-attachment: fixed;
+            background-size: contain; /* Set back to contain to stop the zoom */
+            background-position: center center;
+            background-repeat: no-repeat;
+        }
+
+        /* 2. THE NAVBAR GAP */
+        .content-wrapper {
+            padding-top: 140px; 
+            overflow-x: hidden;
+        }
+
+        .content-wrapper > * {
+            max-width: 1200px;
+            margin: 0 auto 8rem auto;
+            padding: 2rem;
+            animation: revealUp 1.2s cubic-bezier(0.19, 1, 0.22, 1) both;
+        }
+
+        /* 3. GLOBAL TEXT SIZES */
+        h1, h2 {
+            font-size: 4rem !important;
+            font-weight: 800 !important;
+            text-transform: uppercase !important;
+            letter-spacing: -2px !important;
+            color: #ffffff !important;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 2rem !important;
+            font-weight: 700 !important;
+            color: #ffffff !important;
+        }
+
+        p {
+            font-size: 1.1rem !important;
+            line-height: 1.8 !important;
+            color: #94a3b8 !important; /* Muted gray for professional look */
+        }
+
+        /* 4. FORM MERGE FIX (Forces name/phone to separate lines) */
+        form .flex.gap-4, .maestro-stack { 
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 20px !important;
+        }
+
+        /* 5. THE GLOBAL GLASS CARD */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05) !important;
+            backdrop-filter: blur(40px) saturate(180%) !important;
+            border: 1px solid rgba(255, 255, 255, 0.15) !important;
+            border-radius: 40px !important;
+        }
+
+        /* 6. TAGS & SPECIALIZATION */
+        .spec-tag, .taal-tag, .tag {
+            background: rgba(255, 255, 255, 0.08) !important;
+            color: #ffffff !important;
+            border: 1px solid rgba(255, 255, 255, 0.2) !important;
+            padding: 8px 20px;
+            border-radius: 12px;
+            display: inline-block;
+            margin: 5px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* 7. BUTTON STYLING */
+        button, .btn {
+            all: unset;
+            display: inline-block;
+            padding: 16px 40px;
+            border-radius: 100px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            text-align: center;
+        }
+
+        button:hover {
+            background: #f97316 !important;
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(249, 115, 22, 0.4);
+        }
+
+        .orange-text {
+            background: linear-gradient(to right, #f97316, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        @keyframes revealUp {
+            from { opacity: 0; transform: translateY(50px); filter: blur(20px); }
+            to { opacity: 1; transform: translateY(0); filter: blur(0); }
+        }
+
+        @media (max-width: 768px) {
+            h1, h2 { font-size: 2.5rem !important; }
+        }
+    </style>
+</body>
 </html>
